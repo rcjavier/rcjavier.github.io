@@ -10,13 +10,13 @@ Mode:
 - Owner repos: 58
 
 Top 10 skills (normalized + band):
-01. python             100.0 (band=5, smooth_raw=158.046)
-02. frontend            43.5 (band=2, smooth_raw=32.082)
-03. typescript          38.7 (band=2, smooth_raw=25.084)
-04. cli_automation      34.5 (band=2, smooth_raw=19.359)
-05. developer_tools     29.9 (band=2, smooth_raw=13.813)
-06. kotlin              28.3 (band=2, smooth_raw=12.14)
-07. ios                 24.2 (band=1, smooth_raw=8.069)
-08. data_analytics      23.9 (band=1, smooth_raw=7.759)
-09. flutter             23.6 (band=1, smooth_raw=7.495)
-10. ai_agents           21.4 (band=1, smooth_raw=5.645)
+01. python             100.0 (band=5, smooth_raw=158.063)
+02. frontend            43.5 (band=2, smooth_raw=32.079)
+03. typescript          38.7 (band=2, smooth_raw=25.079)
+04. cli_automation      34.5 (band=2, smooth_raw=19.41)
+05. developer_tools     29.9 (band=2, smooth_raw=13.812)
+06. kotlin              28.3 (band=2, smooth_raw=12.138)
+07. ios                 24.3 (band=1, smooth_raw=8.102)
+08. data_analytics      23.9 (band=1, smooth_raw=7.758)
+09. flutter             23.6 (band=1, smooth_raw=7.494)
+10. ai_agents           21.4 (band=1, smooth_raw=5.644)
