@@ -6,17 +6,17 @@ Mode:
 - Blended score = 70% owner-only + 30% all-score with fork penalty
 - Private repos included: yes
 - Smoothing: private-only moving average
-- Active public repos scanned: 255
+- Active public repos scanned: 256
 - Owner repos: 59
 
 Top 10 skills (normalized + band):
-01. python             100.0 (band=5, smooth_raw=158.606)
-02. frontend            43.6 (band=2, smooth_raw=32.305)
-03. typescript          38.5 (band=2, smooth_raw=24.834)
-04. cli_automation      35.8 (band=2, smooth_raw=21.193)
-05. developer_tools     29.8 (band=2, smooth_raw=13.764)
-06. kotlin              28.2 (band=2, smooth_raw=12.062)
-07. ios                 25.5 (band=2, smooth_raw=9.251)
-08. data_analytics      23.8 (band=1, smooth_raw=7.709)
-09. flutter             23.5 (band=1, smooth_raw=7.446)
-10. ai_agents           21.3 (band=1, smooth_raw=5.609)
+01. python             100.0 (band=5, smooth_raw=158.575)
+02. frontend            43.6 (band=2, smooth_raw=32.355)
+03. typescript          38.5 (band=2, smooth_raw=24.827)
+04. cli_automation      35.9 (band=2, smooth_raw=21.264)
+05. developer_tools     29.8 (band=2, smooth_raw=13.762)
+06. kotlin              28.2 (band=2, smooth_raw=12.058)
+07. ios                 25.5 (band=2, smooth_raw=9.305)
+08. data_analytics      23.8 (band=1, smooth_raw=7.706)
+09. flutter             23.5 (band=1, smooth_raw=7.444)
+10. ai_agents           21.3 (band=1, smooth_raw=5.614)
