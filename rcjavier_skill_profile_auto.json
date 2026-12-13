@@ -5,61 +5,61 @@
     {
       "skill": "python",
       "score": 100.0,
-      "raw": 175.305,
+      "raw": 175.319,
       "band": 5
     },
     {
       "skill": "kotlin",
       "score": 93.7,
-      "raw": 156.07,
+      "raw": 156.014,
       "band": 5
     },
     {
       "skill": "frontend",
       "score": 62.1,
-      "raw": 72.607,
+      "raw": 72.686,
       "band": 3
     },
     {
       "skill": "typescript",
       "score": 45.8,
-      "raw": 39.697,
+      "raw": 39.686,
       "band": 3
     },
     {
       "skill": "cli_automation",
       "score": 35.1,
-      "raw": 22.381,
+      "raw": 22.385,
       "band": 2
     },
     {
       "skill": "developer_tools",
       "score": 30.5,
-      "raw": 16.184,
+      "raw": 16.181,
       "band": 2
     },
     {
       "skill": "data_analytics",
       "score": 29.4,
-      "raw": 14.724,
+      "raw": 14.719,
       "band": 2
     },
     {
       "skill": "android",
-      "score": 28.7,
-      "raw": 13.847,
+      "score": 28.6,
+      "raw": 13.838,
       "band": 2
     },
     {
       "skill": "ai_ml",
       "score": 25.1,
-      "raw": 9.856,
+      "raw": 9.853,
       "band": 2
     },
     {
       "skill": "ios",
       "score": 24.5,
-      "raw": 9.187,
+      "raw": 9.184,
       "band": 1
     }
   ],
@@ -69,141 +69,141 @@
     {
       "repo": "rcjavier/gnucash-bookkeeper",
       "fork": false,
-      "age_days": 95.4,
-      "weight": 8.0236,
+      "age_days": 95.6,
+      "weight": 8.0219,
       "top_language": "Python"
     },
     {
       "repo": "rcjavier/pennyworth-memory",
       "fork": false,
-      "age_days": 4.3,
-      "weight": 7.2555,
+      "age_days": 4.5,
+      "weight": 7.2539,
       "top_language": "Python"
     },
     {
       "repo": "rcjavier/grok-box-bootstrap",
       "fork": false,
-      "age_days": 0.4,
-      "weight": 7.1957,
+      "age_days": 0.7,
+      "weight": 7.1942,
       "top_language": "Python"
     },
     {
       "repo": "rcjavier/nexusforge",
       "fork": false,
-      "age_days": 12.1,
-      "weight": 7.0839,
+      "age_days": 12.4,
+      "weight": 7.0824,
       "top_language": "Python"
     },
     {
       "repo": "rcjavier/WiFi_Meter",
       "fork": false,
-      "age_days": 46.3,
-      "weight": 6.9591,
+      "age_days": 46.6,
+      "weight": 6.9576,
       "top_language": "Kotlin"
     },
     {
       "repo": "rcjavier/pse_tracker_2024",
       "fork": false,
-      "age_days": 4.3,
-      "weight": 6.5821,
+      "age_days": 4.5,
+      "weight": 6.5807,
       "top_language": "HTML"
     },
     {
       "repo": "rcjavier/Simple_Compass",
       "fork": false,
-      "age_days": 46.4,
-      "weight": 6.3474,
+      "age_days": 46.7,
+      "weight": 6.346,
       "top_language": "Kotlin"
     },
     {
       "repo": "rcjavier/networth",
       "fork": false,
-      "age_days": 67.6,
-      "weight": 6.1539,
+      "age_days": 67.8,
+      "weight": 6.1526,
       "top_language": "Dart"
     },
     {
       "repo": "rcjavier/dellpogie01.github.io",
       "fork": false,
-      "age_days": 43.8,
-      "weight": 6.1412,
+      "age_days": 44.1,
+      "weight": 6.1399,
       "top_language": "TypeScript"
     },
     {
       "repo": "rcjavier/zettelkasten",
       "fork": false,
-      "age_days": 12.3,
-      "weight": 5.8384,
+      "age_days": 12.5,
+      "weight": 5.8371,
       "top_language": "Python"
     },
     {
       "repo": "rcjavier/Santevi_Subdivision_App",
       "fork": false,
-      "age_days": 49.2,
-      "weight": 5.7851,
+      "age_days": 49.4,
+      "weight": 5.7839,
       "top_language": "Kotlin"
     },
     {
       "repo": "rcjavier/friendster",
       "fork": false,
-      "age_days": 103.9,
-      "weight": 5.7122,
+      "age_days": 104.2,
+      "weight": 5.711,
       "top_language": "HTML"
     },
     {
       "repo": "rcjavier/Ivinex_Guided_Scripts",
       "fork": false,
-      "age_days": 44.4,
-      "weight": 5.6897,
+      "age_days": 44.7,
+      "weight": 5.6885,
       "top_language": "HTML"
     },
     {
       "repo": "rcjavier/MedsAlarm",
       "fork": false,
-      "age_days": 57.4,
-      "weight": 5.6414,
+      "age_days": 57.7,
+      "weight": 5.6402,
       "top_language": "Kotlin"
     },
     {
       "repo": "rcjavier/paperclip",
       "fork": false,
-      "age_days": 184.4,
-      "weight": 5.5777,
+      "age_days": 184.6,
+      "weight": 5.5765,
       "top_language": "TypeScript"
     },
     {
       "repo": "rcjavier/thinking-skills",
       "fork": false,
-      "age_days": 72.4,
-      "weight": 5.4892,
+      "age_days": 72.7,
+      "weight": 5.488,
       "top_language": "Python"
     },
     {
       "repo": "rcjavier/propertycheckph",
       "fork": false,
-      "age_days": 76.3,
-      "weight": 5.4037,
+      "age_days": 76.6,
+      "weight": 5.4026,
       "top_language": "Python"
     },
     {
       "repo": "rcjavier/passive_income_5k",
       "fork": false,
-      "age_days": 116.5,
-      "weight": 5.3337,
+      "age_days": 116.7,
+      "weight": 5.3325,
       "top_language": "Python"
     },
     {
       "repo": "rcjavier/Colors_of_Faith",
       "fork": false,
-      "age_days": 54.8,
-      "weight": 5.2939,
+      "age_days": 55.0,
+      "weight": 5.2927,
       "top_language": "Kotlin"
     },
     {
       "repo": "rcjavier/CapybaRun",
       "fork": false,
-      "age_days": 59.5,
-      "weight": 5.2763,
+      "age_days": 59.7,
+      "weight": 5.2752,
       "top_language": "Kotlin"
     }
   ]
