@@ -193,30 +193,11 @@
     </div>
 
     <div class="card" style="margin-top:18px;">
-      <h2>Anti Hand-Waving Check (Feynman, Fermi, Randi)</h2>
-      <table>
-        <thead>
-          <tr><th>Reviewer</th><th>Challenge</th><th>How this page answers it</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Feynman</td>
-            <td>Can you explain each variable in plain language and tie it to observable data?</td>
-            <td>Yes. Every variable is linked to an observable GitHub field: size, stars, forks, push age, language bytes.</td>
-          </tr>
-          <tr>
-            <td>Fermi</td>
-            <td>Do magnitudes look sane and bounded? Does one outlier break everything?</td>
-            <td>Mostly sane. Log scaling and blending reduce domination, and normalized output is bounded to 10-100.</td>
-          </tr>
-          <tr>
-            <td>Randi</td>
-            <td>Where can this still fool us?</td>
-            <td>Private repos, non-GitHub work, and topic hygiene are blind spots. This is evidence-backed but not a full truth oracle.</td>
-          </tr>
-        </tbody>
-      </table>
-      <div class="note">If any reviewer answer becomes false, the score should be treated as decorative, not decision-grade.</div>
+      <ul>
+        <li>Every variable maps to observable GitHub fields: repository size, stars, forks, push age, and language bytes.</li>
+        <li>Log scaling and bounded normalization limit outlier influence; scores stay between 10 and 100.</li>
+        <li>Known blind spots include private-repository signals, non-GitHub work, and topic hygiene.</li>
+      </ul>
     </div>
   </div>
 </body>
